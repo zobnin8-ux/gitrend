@@ -1,6 +1,6 @@
 {
-  "week": "2026-W47",
-  "generatedAt": "2026-11-21T22:35:21.709Z",
+  "week": "2026-W48",
+  "generatedAt": "2026-11-28T23:06:50.682Z",
   "trends": [],
   "weirdFindOfTheWeek": {
     "title": "Caveman",
@@ -8,10 +8,10 @@
     "url": "https://github.com/JuliusBrussee/caveman",
     "category": "Developer Humor",
     "shortDescription": "AI-помощник, который пытается выполнять задачи без участия человека.",
-    "stars": 121968,
+    "stars": 123511,
     "weeklyGrowth": 0,
     "weirdScore": 33.8,
     "telegramTitle": "Странный GitHub недели: caveman",
-    "telegramPost": "На этой неделе в GitHub обнаружилась крайне странная штука.\n\nJuliusBrussee/caveman — AI-помощник, который пытается выполнять задачи без участия человека.\n\nЗа неделю проект получил +0 ⭐ (всего 121 968). Категория: Developer Humor. Weird score: 33.8.\n\nПохоже, разработчики снова доказали, что интернет любит странные идеи сильнее, чем полезные утилиты.\n\nGitHub: https://github.com/JuliusBrussee/caveman"
+    "telegramPost": "На этой неделе в GitHub обнаружилась крайне странная штука.\n\nJuliusBrussee/caveman — AI-помощник, который пытается выполнять задачи без участия человека.\n\nЗа неделю проект получил +0 ⭐ (всего 123 511). Категория: Developer Humor. Weird score: 33.8.\n\nПохоже, разработчики снова доказали, что интернет любит странные идеи сильнее, чем полезные утилиты.\n\nGitHub: https://github.com/JuliusBrussee/caveman"
   }
 }
