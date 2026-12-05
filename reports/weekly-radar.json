@@ -1,17 +1,57 @@
 {
-  "week": "2026-W48",
-  "generatedAt": "2026-11-28T23:06:50.682Z",
-  "trends": [],
+  "week": "2026-W49",
+  "generatedAt": "2026-12-05T23:37:00.241Z",
+  "trends": [
+    {
+      "title": "Рост AI-агентов для разработки",
+      "summary": "Сразу 5 независимых репозиториев в категории «AI-агенты» показали заметный недельный рост (суммарно +31202 stars).",
+      "whyTrending": "Рост распределён между несколькими проектами (orca, awesome-design-md, last30days-skill, impeccable), что указывает на интерес сообщества к направлению «AI-агенты», а не к одному вирусному репозиторию.",
+      "category": "ai-agents",
+      "signalStrength": "high",
+      "repos": [
+        {
+          "name": "orca",
+          "url": "https://github.com/stablyai/orca",
+          "stars": 158213,
+          "starsDelta": 14516
+        },
+        {
+          "name": "awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "stars": 134754,
+          "starsDelta": 5161
+        },
+        {
+          "name": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "stars": 81058,
+          "starsDelta": 4227
+        },
+        {
+          "name": "impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "stars": 122521,
+          "starsDelta": 4034
+        },
+        {
+          "name": "rust-anything",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "stars": 14398,
+          "starsDelta": 3264
+        }
+      ]
+    }
+  ],
   "weirdFindOfTheWeek": {
     "title": "Caveman",
     "repo": "JuliusBrussee/caveman",
     "url": "https://github.com/JuliusBrussee/caveman",
     "category": "Developer Humor",
     "shortDescription": "AI-помощник, который пытается выполнять задачи без участия человека.",
-    "stars": 123511,
-    "weeklyGrowth": 0,
-    "weirdScore": 33.8,
+    "stars": 125084,
+    "weeklyGrowth": 1573,
+    "weirdScore": 54.8,
     "telegramTitle": "Странный GitHub недели: caveman",
-    "telegramPost": "На этой неделе в GitHub обнаружилась крайне странная штука.\n\nJuliusBrussee/caveman — AI-помощник, который пытается выполнять задачи без участия человека.\n\nЗа неделю проект получил +0 ⭐ (всего 123 511). Категория: Developer Humor. Weird score: 33.8.\n\nПохоже, разработчики снова доказали, что интернет любит странные идеи сильнее, чем полезные утилиты.\n\nGitHub: https://github.com/JuliusBrussee/caveman"
+    "telegramPost": "На этой неделе в GitHub обнаружилась крайне странная штука.\n\nJuliusBrussee/caveman — AI-помощник, который пытается выполнять задачи без участия человека.\n\nЗа неделю проект получил +1573 ⭐ (всего 125 084). Категория: Developer Humor. Weird score: 54.8.\n\nПохоже, разработчики снова доказали, что интернет любит странные идеи сильнее, чем полезные утилиты.\n\nGitHub: https://github.com/JuliusBrussee/caveman"
   }
 }
