@@ -1,43 +1,43 @@
 {
-  "week": "2026-W49",
-  "generatedAt": "2026-12-05T23:37:00.241Z",
+  "week": "2026-W50",
+  "generatedAt": "2026-12-13T07:12:12.960Z",
   "trends": [
     {
       "title": "Рост AI-агентов для разработки",
-      "summary": "Сразу 5 независимых репозиториев в категории «AI-агенты» показали заметный недельный рост (суммарно +31202 stars).",
-      "whyTrending": "Рост распределён между несколькими проектами (orca, awesome-design-md, last30days-skill, impeccable), что указывает на интерес сообщества к направлению «AI-агенты», а не к одному вирусному репозиторию.",
+      "summary": "Сразу 5 независимых репозиториев в категории «AI-агенты» показали заметный недельный рост (суммарно +81576 stars).",
+      "whyTrending": "Рост распределён между несколькими проектами (orca, rea, skills, awesome-design-md), что указывает на интерес сообщества к направлению «AI-агенты», а не к одному вирусному репозиторию.",
       "category": "ai-agents",
       "signalStrength": "high",
       "repos": [
         {
           "name": "orca",
           "url": "https://github.com/stablyai/orca",
-          "stars": 158213,
-          "starsDelta": 14516
+          "stars": 178261,
+          "starsDelta": 34564
+        },
+        {
+          "name": "rea",
+          "url": "https://github.com/morluto/rea",
+          "stars": 497714,
+          "starsDelta": 15560
+        },
+        {
+          "name": "skills",
+          "url": "https://github.com/mattpocock/skills",
+          "stars": 345837,
+          "starsDelta": 11095
         },
         {
           "name": "awesome-design-md",
           "url": "https://github.com/VoltAgent/awesome-design-md",
-          "stars": 134754,
-          "starsDelta": 5161
+          "stars": 139801,
+          "starsDelta": 10208
         },
         {
-          "name": "last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "stars": 81058,
-          "starsDelta": 4227
-        },
-        {
-          "name": "impeccable",
-          "url": "https://github.com/pbakaus/impeccable",
-          "stars": 122521,
-          "starsDelta": 4034
-        },
-        {
-          "name": "rust-anything",
-          "url": "https://github.com/erkamyaman/rust-anything",
-          "stars": 14398,
-          "starsDelta": 3264
+          "name": "ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "stars": 210912,
+          "starsDelta": 10149
         }
       ]
     }
@@ -48,10 +48,10 @@
     "url": "https://github.com/JuliusBrussee/caveman",
     "category": "Developer Humor",
     "shortDescription": "AI-помощник, который пытается выполнять задачи без участия человека.",
-    "stars": 125084,
-    "weeklyGrowth": 1573,
-    "weirdScore": 54.8,
+    "stars": 126443,
+    "weeklyGrowth": 2932,
+    "weirdScore": 54.9,
     "telegramTitle": "Странный GitHub недели: caveman",
-    "telegramPost": "На этой неделе в GitHub обнаружилась крайне странная штука.\n\nJuliusBrussee/caveman — AI-помощник, который пытается выполнять задачи без участия человека.\n\nЗа неделю проект получил +1573 ⭐ (всего 125 084). Категория: Developer Humor. Weird score: 54.8.\n\nПохоже, разработчики снова доказали, что интернет любит странные идеи сильнее, чем полезные утилиты.\n\nGitHub: https://github.com/JuliusBrussee/caveman"
+    "telegramPost": "На этой неделе в GitHub обнаружилась крайне странная штука.\n\nJuliusBrussee/caveman — AI-помощник, который пытается выполнять задачи без участия человека.\n\nЗа неделю проект получил +2932 ⭐ (всего 126 443). Категория: Developer Humor. Weird score: 54.9.\n\nПохоже, разработчики снова доказали, что интернет любит странные идеи сильнее, чем полезные утилиты.\n\nGitHub: https://github.com/JuliusBrussee/caveman"
   }
 }
