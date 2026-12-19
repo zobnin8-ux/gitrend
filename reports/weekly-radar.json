@@ -1,43 +1,64 @@
 {
-  "week": "2026-W50",
-  "generatedAt": "2026-12-13T07:12:12.960Z",
+  "week": "2026-W51",
+  "generatedAt": "2026-12-19T20:42:35.109Z",
   "trends": [
     {
       "title": "Рост AI-агентов для разработки",
-      "summary": "Сразу 5 независимых репозиториев в категории «AI-агенты» показали заметный недельный рост (суммарно +81576 stars).",
-      "whyTrending": "Рост распределён между несколькими проектами (orca, rea, skills, awesome-design-md), что указывает на интерес сообщества к направлению «AI-агенты», а не к одному вирусному репозиторию.",
+      "summary": "Сразу 5 независимых репозиториев в категории «AI-агенты» показали заметный недельный рост (суммарно +122575 stars).",
+      "whyTrending": "Рост распределён между несколькими проектами (orca, rea, skills, ponytail), что указывает на интерес сообщества к направлению «AI-агенты», а не к одному вирусному репозиторию.",
       "category": "ai-agents",
       "signalStrength": "high",
       "repos": [
         {
           "name": "orca",
           "url": "https://github.com/stablyai/orca",
-          "stars": 178261,
-          "starsDelta": 34564
+          "stars": 196483,
+          "starsDelta": 52786
         },
         {
           "name": "rea",
           "url": "https://github.com/morluto/rea",
-          "stars": 497714,
-          "starsDelta": 15560
+          "stars": 504723,
+          "starsDelta": 22569
         },
         {
           "name": "skills",
           "url": "https://github.com/mattpocock/skills",
-          "stars": 345837,
-          "starsDelta": 11095
-        },
-        {
-          "name": "awesome-design-md",
-          "url": "https://github.com/VoltAgent/awesome-design-md",
-          "stars": 139801,
-          "starsDelta": 10208
+          "stars": 352939,
+          "starsDelta": 18197
         },
         {
           "name": "ponytail",
           "url": "https://github.com/DietrichGebert/ponytail",
-          "stars": 210912,
-          "starsDelta": 10149
+          "stars": 216557,
+          "starsDelta": 15794
+        },
+        {
+          "name": "awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "stars": 142822,
+          "starsDelta": 13229
+        }
+      ]
+    },
+    {
+      "title": "Рост экосистемы MCP",
+      "summary": "Несколько проектов в категории «Model Context Protocol (MCP)» (f-ck_data_brokers, cc-switch) одновременно набирают популярность (+14316 stars за неделю).",
+      "whyTrending": "Одновременный недельный рост у 2 проектов в одной категории — признак формирования направления «Model Context Protocol (MCP)» среди разработчиков.",
+      "category": "mcp",
+      "signalStrength": "medium",
+      "repos": [
+        {
+          "name": "f-ck_data_brokers",
+          "url": "https://github.com/gary23w/f-ck_data_brokers",
+          "stars": 10840,
+          "starsDelta": 9522
+        },
+        {
+          "name": "cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "stars": 162586,
+          "starsDelta": 4794
         }
       ]
     }
@@ -48,10 +69,10 @@
     "url": "https://github.com/JuliusBrussee/caveman",
     "category": "Developer Humor",
     "shortDescription": "AI-помощник, который пытается выполнять задачи без участия человека.",
-    "stars": 126443,
-    "weeklyGrowth": 2932,
-    "weirdScore": 54.9,
+    "stars": 127645,
+    "weeklyGrowth": 4134,
+    "weirdScore": 55,
     "telegramTitle": "Странный GitHub недели: caveman",
-    "telegramPost": "На этой неделе в GitHub обнаружилась крайне странная штука.\n\nJuliusBrussee/caveman — AI-помощник, который пытается выполнять задачи без участия человека.\n\nЗа неделю проект получил +2932 ⭐ (всего 126 443). Категория: Developer Humor. Weird score: 54.9.\n\nПохоже, разработчики снова доказали, что интернет любит странные идеи сильнее, чем полезные утилиты.\n\nGitHub: https://github.com/JuliusBrussee/caveman"
+    "telegramPost": "На этой неделе в GitHub обнаружилась крайне странная штука.\n\nJuliusBrussee/caveman — AI-помощник, который пытается выполнять задачи без участия человека.\n\nЗа неделю проект получил +4134 ⭐ (всего 127 645). Категория: Developer Humor. Weird score: 55.\n\nПохоже, разработчики снова доказали, что интернет любит странные идеи сильнее, чем полезные утилиты.\n\nGitHub: https://github.com/JuliusBrussee/caveman"
   }
 }
